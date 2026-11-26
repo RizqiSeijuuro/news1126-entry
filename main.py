@@ -371,6 +371,8 @@ def render():
 
 
 def main():
+    # Entry point: MAKEFUN_OUTPUT_DIR is set by the bounty harness at run
+    # time; /output is the documented fallback when it is unset.
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     out_path = os.path.join(output_dir, "entry.png")
